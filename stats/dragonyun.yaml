@@ -1,17 +1,17 @@
 username: dragonyun
-updatedAt: 2026-11-19T14:53:51.778Z
+updatedAt: 2026-12-01T14:01:11.122Z
 skills:
   teamai:
     count: 3
     lastUsed: 2026-11-19T14:49:02.372Z
 interventions:
-  sessions: 8
+  sessions: 10
   interrupt: 0
   toolReject: 0
   correction: 1
 attended:
   interventions:
-    sessions: 8
+    sessions: 10
     interrupt: 0
     toolReject: 0
     correction: 1
